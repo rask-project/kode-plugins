@@ -1,0 +1,66 @@
+{
+  "plugins": [
+    {
+      "id": "images",
+      "name": "Images",
+      "description": "Images in a split instead of the system's app: zoom, rotate, flip, crop, resize and adjust, then save or export; SVGs previewed beside their source, their colors edited; Icon Composer icons in every appearance, their layers edited.",
+      "repository": "https://github.com/rask-project/kode-images",
+      "icon": "photo",
+      "releases": [
+        {
+          "version": "0.1.0",
+          "sdk": "1.3",
+          "url": "https://github.com/rask-project/kode-images/releases/download/v0.1.0/kode-plugin-images-0.1.0-macos-arm64.zip",
+          "sha256": "953360125c502927640a9c07c044fa25777486304e77d2a62ea04c2d834a0767",
+          "size": 396774
+        },
+        {
+          "version": "0.2.0",
+          "sdk": "1.3",
+          "url": "https://github.com/rask-project/kode-images/releases/download/v0.2.0/kode-plugin-images-0.2.0-macos-arm64.zip",
+          "sha256": "7d885ffb0fd8314d1458a99251a95d7a82f1ae83bb62819a9a2def2118b35947",
+          "size": 400549
+        }
+      ]
+    },
+    {
+      "id": "markdown",
+      "name": "Markdown",
+      "description": "Markdown as it reads: formatted while you write it (only the line being edited shows its syntax), with a formatting bar.",
+      "repository": "https://github.com/rask-project/kode-markdown",
+      "icon": "text.document",
+      "releases": [
+        {
+          "version": "0.1.0",
+          "sdk": "1.1",
+          "url": "https://github.com/rask-project/kode-markdown/releases/download/v0.1.0/kode-plugin-markdown-0.1.0-macos-arm64.zip",
+          "sha256": "0199c0c30ee00e77648457ca0c0c8ac4e690168f80879e32bc9d991249241be6",
+          "size": 119670
+        },
+        {
+          "version": "0.2.0",
+          "sdk": "1.4",
+          "url": "https://github.com/rask-project/kode-markdown/releases/download/v0.2.0/kode-plugin-markdown-0.2.0-macos-arm64.zip",
+          "sha256": "93910d3476cc8c3cd10343382f830f4a7eead3da3714c8ae96c7004c8026fbf8",
+          "size": 124397
+        }
+      ]
+    },
+    {
+      "id": "sufflor",
+      "name": "Sufflør",
+      "description": "Code suggestions as you type, from a local model on llama.cpp's server (fill-in-the-middle).",
+      "repository": "https://github.com/rask-project/kode-sufflor",
+      "icon": "text.bubble",
+      "releases": [
+        {
+          "version": "0.1.0",
+          "sdk": "1.2",
+          "url": "https://github.com/rask-project/kode-sufflor/releases/download/v0.1.0/kode-plugin-sufflor-0.1.0-macos-arm64.zip",
+          "sha256": "9e7e23d378ac8dbcb9b990dc8c720de088c9d6e0b760d37a4919e67d7c10decd",
+          "size": 31852
+        }
+      ]
+    }
+  ]
+}

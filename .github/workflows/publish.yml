@@ -1,0 +1,59 @@
+name: Publish
+
+# The index Kode reads (https://rask-project.github.io/kode-plugins/index.json):
+# the plugins' new releases added (tools/sync.py), committed, signed with the
+# INDEX_ED25519_PRIVATE_KEY secret (tools/sign.sh), published by Pages.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Add new releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/sync.py
+
+      - name: Commit the index
+        run: |
+          if git diff --quiet index.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Index: new releases" index.json
+          git push
+
+      - name: Sign
+        env:
+          KEY: ${{ secrets.INDEX_ED25519_PRIVATE_KEY }}
+        run: |
+          umask 077
+          printf '%s\n' "$KEY" > "$RUNNER_TEMP/key.pem"
+          tools/sign.sh "$RUNNER_TEMP/key.pem" site
+          rm "$RUNNER_TEMP/key.pem"
+          cp README.md site/
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,7 @@
+{
+  "plugins": [
+    { "id": "images", "repository": "rask-project/kode-images" },
+    { "id": "markdown", "repository": "rask-project/kode-markdown" },
+    { "id": "sufflor", "repository": "rask-project/kode-sufflor" }
+  ]
+}

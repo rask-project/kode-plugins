@@ -1,0 +1,32 @@
+# Kode plugins
+
+The index of [Kode](https://github.com/rask-project/kode)'s plugins, which
+Settings > Plugins reads to offer them and their updates:
+<https://rask-project.github.io/kode-plugins/index.json>, signed
+(`index.json.sig`, Ed25519; Kode is built with the public key in `index.pub`).
+
+| Plugin | Repository |
+|---|---|
+| Images | [kode-images](https://github.com/rask-project/kode-images) |
+| Markdown | [kode-markdown](https://github.com/rask-project/kode-markdown) |
+| Sufflør | [kode-sufflor](https://github.com/rask-project/kode-sufflor) |
+
+## How it is made
+
+- `sources.json` names each plugin's repository.
+- `tools/sync.py` adds their new GitHub Releases to `index.json`: each zip
+  downloaded and checked (its release's `SHA256SUMS.txt`, one folder named by
+  the id, a manifest of that id, the tag's version and an SDK), listed with its
+  SHA-256 and size. A release once listed never changes.
+- The Publish workflow runs it on each push, every six hours and by hand,
+  commits the index, signs it (`tools/sign.sh`, the
+  `INDEX_ED25519_PRIVATE_KEY` secret) and publishes both files with Pages.
+
+Kode offers each plugin's newest release for its SDK (the same major, the
+same or an older minor), and refuses an index whose signature does not hold.
+
+## A new plugin
+
+Its repository from
+[kode-plugin-template](https://github.com/rask-project/kode-plugin-template),
+released with a `v*` tag; then its line in `sources.json`.
