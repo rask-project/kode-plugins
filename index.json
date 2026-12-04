@@ -13,6 +13,13 @@
           "url": "https://github.com/rask-project/kode-git/releases/download/v0.1.0/kode-plugin-git-0.1.0-macos-arm64.zip",
           "sha256": "cf95ea16ae8b147dc28584f2acef6b32d7764ea3762b55c68fd832a54e915e98",
           "size": 495305
+        },
+        {
+          "version": "0.2.0",
+          "sdk": "1.7",
+          "url": "https://github.com/rask-project/kode-git/releases/download/v0.2.0/kode-plugin-git-0.2.0-macos-arm64.zip",
+          "sha256": "e8998654beb5067ecca088012434bcd7a4fe1737e4fb7d91fd247eafc0980b5c",
+          "size": 551516
         }
       ]
     },
