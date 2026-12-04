@@ -66,6 +66,13 @@
           "url": "https://github.com/rask-project/kode-markdown/releases/download/v0.2.0/kode-plugin-markdown-0.2.0-macos-arm64.zip",
           "sha256": "93910d3476cc8c3cd10343382f830f4a7eead3da3714c8ae96c7004c8026fbf8",
           "size": 124397
+        },
+        {
+          "version": "0.3.0",
+          "sdk": "1.9",
+          "url": "https://github.com/rask-project/kode-markdown/releases/download/v0.3.0/kode-plugin-markdown-0.3.0-macos-arm64.zip",
+          "sha256": "164c7a009fcc71775cc8c947faae2d52140bc5edd4396b6274a55240475acb26",
+          "size": 1859249
         }
       ]
     },
