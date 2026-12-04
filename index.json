@@ -82,6 +82,13 @@
           "url": "https://github.com/rask-project/kode-sufflor/releases/download/v0.1.0/kode-plugin-sufflor-0.1.0-macos-arm64.zip",
           "sha256": "9e7e23d378ac8dbcb9b990dc8c720de088c9d6e0b760d37a4919e67d7c10decd",
           "size": 31852
+        },
+        {
+          "version": "0.2.0",
+          "sdk": "1.5",
+          "url": "https://github.com/rask-project/kode-sufflor/releases/download/v0.2.0/kode-plugin-sufflor-0.2.0-macos-arm64.zip",
+          "sha256": "73feafc1b8cdb1146431631c324922fc4405aa745875d342f890a6c561e1d1c3",
+          "size": 68536
         }
       ]
     }
