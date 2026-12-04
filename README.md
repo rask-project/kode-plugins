@@ -7,6 +7,7 @@ Settings > Plugins reads to offer them and their updates:
 
 | Plugin | Repository |
 |---|---|
+| Git | [kode-git](https://github.com/rask-project/kode-git) |
 | Images | [kode-images](https://github.com/rask-project/kode-images) |
 | Markdown | [kode-markdown](https://github.com/rask-project/kode-markdown) |
 | Sufflør | [kode-sufflor](https://github.com/rask-project/kode-sufflor) |
