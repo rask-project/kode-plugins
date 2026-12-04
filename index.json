@@ -1,6 +1,22 @@
 {
   "plugins": [
     {
+      "id": "git",
+      "name": "Git",
+      "description": "Who changed each line (blame), the changed lines in the gutter, the files' status in the tree, a Git page to stage and commit, branches, worktrees, stashes and history, comparisons, conflicts and a merge editor, the branch in the status bar.",
+      "repository": "https://github.com/rask-project/kode-git",
+      "icon": "arrow.triangle.branch",
+      "releases": [
+        {
+          "version": "0.1.0",
+          "sdk": "1.6",
+          "url": "https://github.com/rask-project/kode-git/releases/download/v0.1.0/kode-plugin-git-0.1.0-macos-arm64.zip",
+          "sha256": "cf95ea16ae8b147dc28584f2acef6b32d7764ea3762b55c68fd832a54e915e98",
+          "size": 495305
+        }
+      ]
+    },
+    {
       "id": "images",
       "name": "Images",
       "description": "Images in a split instead of the system's app: zoom, rotate, flip, crop, resize and adjust, then save or export; SVGs previewed beside their source, their colors edited; Icon Composer icons in every appearance, their layers edited.",
