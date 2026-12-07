@@ -1,6 +1,22 @@
 {
   "plugins": [
     {
+      "id": "cmake",
+      "name": "CMake",
+      "description": "Configure, build, test, deploy and run a CMake project: its presets and build folders, the target and the device it runs on (here, an SSH device, a build extension's: the Qt plugin's Android devices), the output with its errors in the documents, clangd and the linters on the build chosen.",
+      "repository": "https://github.com/rask-project/kode-cmake",
+      "icon": "hammer",
+      "releases": [
+        {
+          "version": "0.1.0",
+          "sdk": "1.10",
+          "url": "https://github.com/rask-project/kode-cmake/releases/download/v0.1.0/kode-plugin-cmake-0.1.0-macos-arm64.zip",
+          "sha256": "0da435310df3a54303e616000176ce25bae2883b427f73b2a4ac4245a79a32d5",
+          "size": 394963
+        }
+      ]
+    },
+    {
       "id": "git",
       "name": "Git",
       "description": "Who changed each line (blame), the changed lines in the gutter, the files' status in the tree, a Git page to stage and commit, branches, worktrees, stashes and history, comparisons, conflicts and a merge editor, the branch in the status bar.",
@@ -20,6 +36,13 @@
           "url": "https://github.com/rask-project/kode-git/releases/download/v0.2.0/kode-plugin-git-0.2.0-macos-arm64.zip",
           "sha256": "e8998654beb5067ecca088012434bcd7a4fe1737e4fb7d91fd247eafc0980b5c",
           "size": 551516
+        },
+        {
+          "version": "0.2.1",
+          "sdk": "1.7",
+          "url": "https://github.com/rask-project/kode-git/releases/download/v0.2.1/kode-plugin-git-0.2.1-macos-arm64.zip",
+          "sha256": "2a29e917a4f127da06d04dabd682621f0ca217ba521a5d9f222d5d1c8ca2102b",
+          "size": 551364
         }
       ]
     },
@@ -73,6 +96,22 @@
           "url": "https://github.com/rask-project/kode-markdown/releases/download/v0.3.0/kode-plugin-markdown-0.3.0-macos-arm64.zip",
           "sha256": "164c7a009fcc71775cc8c947faae2d52140bc5edd4396b6274a55240475acb26",
           "size": 1859249
+        }
+      ]
+    },
+    {
+      "id": "qt",
+      "name": "Qt",
+      "description": "Qt for the CMake plugin's projects: New Qt Configuration (this Mac, Android) from the Qts, Android SDKs, NDKs and JDKs installed; Qt for Android's devices, its APK deployed and started with adb.",
+      "repository": "https://github.com/rask-project/kode-qt",
+      "icon": "cube",
+      "releases": [
+        {
+          "version": "0.1.0",
+          "sdk": "1.10",
+          "url": "https://github.com/rask-project/kode-qt/releases/download/v0.1.0/kode-plugin-qt-0.1.0-macos-arm64.zip",
+          "sha256": "b7d146ee1f20db8204f620248f021aba92ec47d736aa055dd34c9dbb75915a65",
+          "size": 83910
         }
       ]
     },
