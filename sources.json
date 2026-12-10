@@ -1,5 +1,6 @@
 {
   "plugins": [
+    { "id": "agents", "repository": "rask-project/kode-agents" },
     { "id": "cmake", "repository": "rask-project/kode-cmake" },
     { "id": "git", "repository": "rask-project/kode-git" },
     { "id": "images", "repository": "rask-project/kode-images" },
