@@ -100,6 +100,22 @@
       ]
     },
     {
+      "id": "konsoll",
+      "name": "Konsoll",
+      "description": "A terminal in Kode's panel: Konsoll's, in the window's folder, here or on its host.",
+      "repository": "https://github.com/rask-project/kode-konsoll",
+      "icon": "apple.terminal",
+      "releases": [
+        {
+          "version": "0.1.0",
+          "sdk": "1.17",
+          "url": "https://github.com/rask-project/kode-konsoll/releases/download/v0.1.0/kode-plugin-konsoll-0.1.0-macos-arm64.zip",
+          "sha256": "c82e2fe666256de5f69ab02d6f896aaed66ea66ab7d974c290279ea4dcf88533",
+          "size": 516434
+        }
+      ]
+    },
+    {
       "id": "markdown",
       "name": "Markdown",
       "description": "Markdown as it reads: formatted while you write it (only the line being edited shows its syntax), with a formatting bar.",
