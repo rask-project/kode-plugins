@@ -119,6 +119,13 @@
           "url": "https://github.com/rask-project/kode-konsoll/releases/download/v0.1.0/kode-plugin-konsoll-0.1.0-macos-arm64.zip",
           "sha256": "c82e2fe666256de5f69ab02d6f896aaed66ea66ab7d974c290279ea4dcf88533",
           "size": 516434
+        },
+        {
+          "version": "0.2.0",
+          "sdk": "1.17",
+          "url": "https://github.com/rask-project/kode-konsoll/releases/download/v0.2.0/kode-plugin-konsoll-0.2.0-macos-arm64.zip",
+          "sha256": "a706c22debde20677845b05c90a64675484a3c3ba6efff058f7f4cd2599669f3",
+          "size": 517457
         }
       ]
     },
