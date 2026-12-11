@@ -20,6 +20,13 @@
           "url": "https://github.com/rask-project/kode-agents/releases/download/v0.2.0/kode-plugin-agents-0.2.0-macos-arm64.zip",
           "sha256": "031036ebabf9e4bdfe1261589aa8b8fb9a8e907c2f9832e32457863d44f2c9e5",
           "size": 570826
+        },
+        {
+          "version": "0.2.1",
+          "sdk": "1.18",
+          "url": "https://github.com/rask-project/kode-agents/releases/download/v0.2.1/kode-plugin-agents-0.2.1-macos-arm64.zip",
+          "sha256": "2efd268bf5977337a6a10e9778138cf2fff7551fd391ba2bda33460482c2061a",
+          "size": 573861
         }
       ]
     },
@@ -86,7 +93,7 @@
     {
       "id": "images",
       "name": "Images",
-      "description": "Images in a split instead of the system's app: zoom, rotate, flip, crop, resize and adjust, then save or export; SVGs previewed beside their source, their colors edited; Icon Composer icons in every appearance, their layers edited.",
+      "description": "Images in a split instead of the system's app: zoom, rotate, flip, crop, resize and adjust, then save or export; SVGs previewed beside their source and edited as drawings; Icon Composer icons in every appearance, their layers edited.",
       "repository": "https://github.com/rask-project/kode-images",
       "icon": "photo",
       "releases": [
@@ -103,6 +110,13 @@
           "url": "https://github.com/rask-project/kode-images/releases/download/v0.2.0/kode-plugin-images-0.2.0-macos-arm64.zip",
           "sha256": "7d885ffb0fd8314d1458a99251a95d7a82f1ae83bb62819a9a2def2118b35947",
           "size": 400549
+        },
+        {
+          "version": "0.3.0",
+          "sdk": "1.12",
+          "url": "https://github.com/rask-project/kode-images/releases/download/v0.3.0/kode-plugin-images-0.3.0-macos-arm64.zip",
+          "sha256": "76d46a46c9a2481e2fba3191339136afaea67435fd85e876fd69863682657a75",
+          "size": 687321
         }
       ]
     },
@@ -126,6 +140,13 @@
           "url": "https://github.com/rask-project/kode-konsoll/releases/download/v0.2.0/kode-plugin-konsoll-0.2.0-macos-arm64.zip",
           "sha256": "a706c22debde20677845b05c90a64675484a3c3ba6efff058f7f4cd2599669f3",
           "size": 517457
+        },
+        {
+          "version": "0.2.1",
+          "sdk": "1.17",
+          "url": "https://github.com/rask-project/kode-konsoll/releases/download/v0.2.1/kode-plugin-konsoll-0.2.1-macos-arm64.zip",
+          "sha256": "fe22946041824d3e0d4d5f56a2abf5f59c1fd87bac5f5e2d01bd2358488f5c48",
+          "size": 518151
         }
       ]
     },
