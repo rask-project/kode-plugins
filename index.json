@@ -85,6 +85,29 @@
           "url": "https://github.com/rask-project/kode-cmake/releases/download/v0.2.1/kode-plugin-cmake-0.2.1-macos-arm64.zip",
           "sha256": "0cde2e59ce789a4b470b826d69d3cc595d2496ec2e15a83db8844a6b26648add",
           "size": 406993
+        },
+        {
+          "version": "0.3.0",
+          "sdk": "1.19",
+          "url": "https://github.com/rask-project/kode-cmake/releases/download/v0.3.0/kode-plugin-cmake-0.3.0-macos-arm64.zip",
+          "sha256": "6a2c21c3bb2da67071f456f36b93c644f21a45b2d173b3ab0d9aaeef025e6c92",
+          "size": 410745
+        }
+      ]
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "description": "Build a CMake project in a Docker container: New Docker Configuration (an image or a Dockerfile, its platform, the compiler and Qt found in it) for the CMake plugin, whose configure, build, tests and Run then go through the project's container, here or on an SSH folder's host; the project's containers in a panel page, a terminal in one (Konsoll's); Dockerfiles linted with hadolint.",
+      "repository": "https://github.com/rask-project/kode-docker",
+      "icon": "shippingbox",
+      "releases": [
+        {
+          "version": "0.1.0",
+          "sdk": "1.19",
+          "url": "https://github.com/rask-project/kode-docker/releases/download/v0.1.0/kode-plugin-docker-0.1.0-macos-arm64.zip",
+          "sha256": "1edcd6e68da1f33e524402cf725c421838a7b44ef8933cb7dee4dd14b7e40adc",
+          "size": 106713
         }
       ]
     },
