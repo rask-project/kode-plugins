@@ -48,6 +48,13 @@
           "url": "https://github.com/rask-project/kode-agents/releases/download/v0.3.2/kode-plugin-agents-0.3.2-macos-arm64.zip",
           "sha256": "0bd1186c3964a90ae34f082778108f215a83ec258196b534e72e233b4bd44f6a",
           "size": 581778
+        },
+        {
+          "version": "0.4.0",
+          "sdk": "1.18",
+          "url": "https://github.com/rask-project/kode-agents/releases/download/v0.4.0/kode-plugin-agents-0.4.0-macos-arm64.zip",
+          "sha256": "67de353aa34b9abe3ce451f5e73e806087275d534525afb5c7bc34687c8d2239",
+          "size": 597686
         }
       ]
     },
