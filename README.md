@@ -9,6 +9,7 @@ Settings > Plugins reads to offer them and their updates:
 |---|---|
 | Agents | [kode-agents](https://github.com/rask-project/kode-agents) |
 | CMake | [kode-cmake](https://github.com/rask-project/kode-cmake) |
+| Docker | [kode-docker](https://github.com/rask-project/kode-docker) |
 | Git | [kode-git](https://github.com/rask-project/kode-git) |
 | Images | [kode-images](https://github.com/rask-project/kode-images) |
 | Konsoll | [kode-konsoll](https://github.com/rask-project/kode-konsoll) |
