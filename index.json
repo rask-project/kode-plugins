@@ -62,6 +62,13 @@
           "url": "https://github.com/rask-project/kode-agents/releases/download/v0.5.0/kode-plugin-agents-0.5.0-macos-arm64.zip",
           "sha256": "509573be75229059fb1a67e2a08a507cfa76a4b637c1d94cf490ee36642085ce",
           "size": 629431
+        },
+        {
+          "version": "0.5.1",
+          "sdk": "1.18",
+          "url": "https://github.com/rask-project/kode-agents/releases/download/v0.5.1/kode-plugin-agents-0.5.1-macos-arm64.zip",
+          "sha256": "716070c4c60da9ef8d293010391d61277ecc1887071b24cbdef494b11dd5d857",
+          "size": 629439
         }
       ]
     },
@@ -242,6 +249,13 @@
           "url": "https://github.com/rask-project/kode-markdown/releases/download/v0.5.0/kode-plugin-markdown-0.5.0-macos-arm64.zip",
           "sha256": "1301763255958231dadaaf5a289b12180276750922fa5faef125779895fa0b4e",
           "size": 1882662
+        },
+        {
+          "version": "0.5.1",
+          "sdk": "1.16",
+          "url": "https://github.com/rask-project/kode-markdown/releases/download/v0.5.1/kode-plugin-markdown-0.5.1-macos-arm64.zip",
+          "sha256": "3fe6662799d5c741ac9b08fc9e8296a08b5e8e3798e14f16886b7c9c2ccbeeca",
+          "size": 1883615
         }
       ]
     },
