@@ -113,6 +113,13 @@
           "url": "https://github.com/rask-project/kode-cmake/releases/download/v0.3.0/kode-plugin-cmake-0.3.0-macos-arm64.zip",
           "sha256": "6a2c21c3bb2da67071f456f36b93c644f21a45b2d173b3ab0d9aaeef025e6c92",
           "size": 410745
+        },
+        {
+          "version": "0.3.1",
+          "sdk": "1.20",
+          "url": "https://github.com/rask-project/kode-cmake/releases/download/v0.3.1/kode-plugin-cmake-0.3.1-macos-arm64.zip",
+          "sha256": "400d80efe0dbe27e8d67307deac0d6886e72c8f50b77d0bd74c3df31692fdb9d",
+          "size": 412567
         }
       ]
     },
